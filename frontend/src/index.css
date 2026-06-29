@@ -1,0 +1,50 @@
+@import url('https://googleapis.com');
+
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-navy: #0A192F;
+    --color-navy-dark: #050D1A;
+    --color-slate-body: #334155;    
+    --color-slate-muted: #64748B;   
+    --color-slate-surface: #F8FAFC; 
+    --color-electric: #00D2FF;
+    --color-electric-hover: #00A8CC;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FFFFFF;
+    color: var(--color-slate-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--color-navy);
+    font-weight: 700;
+  }
+}
+
+@layer utilities {
+  .bg-navy { background-color: var(--color-navy); }
+  .bg-navy-dark { background-color: var(--color-navy-dark); }
+  .bg-slate-surface { background-color: var(--color-slate-surface); }
+  .bg-electric { background-color: var(--color-electric); }
+  .bg-electric-hover { background-color: var(--color-electric-hover); }
+
+  .text-navy { color: var(--color-navy); }
+  .text-slate-body { color: var(--color-slate-body); }
+  .text-slate-muted { color: var(--color-slate-muted); }
+  .text-electric { color: var(--color-electric); }
+  .text-electric-hover { color: var(--color-electric-hover); }
+  
+  .border-navy { border-color: var(--color-navy); }
+}
